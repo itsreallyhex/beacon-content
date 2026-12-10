@@ -25,6 +25,28 @@
         { "name": "reloaded", "cues": [ { "at": 54.0, "show": true, "fade": 0 } ] },
         { "name": "mecha", "cues": [ { "at": 53.55, "show": true, "fade": 0.5 } ] }
       ]
+    },
+    {
+      "id": "snoop",
+      "asset": "snoop",
+      "then": "eminem",
+      "gap": 2,
+      "scale": 21.1,
+      "fade": 1.5,
+      "cues": [
+        { "at": 0, "ground": true },
+        { "at": 153.2, "ground": false }
+      ],
+      "parts": [
+        { "name": "snoop", "cues": [ { "at": 0, "show": true, "fade": 0 }, { "at": 82, "show": false, "fade": 0 } ] },
+        { "name": "retro", "cues": [ { "at": 36.5, "show": true, "fade": 1.0 }, { "at": 82, "show": false, "fade": 0 } ] },
+        { "name": "retro2", "cues": [ { "at": 82, "show": true, "fade": 0 } ] }
+      ],
+      "moments": [
+        { "at": 0, "sky": "snoop_night", "blend": 0 },
+        { "at": 70, "sky": "snoop_space", "blend": 12 },
+        { "at": 82, "fly": true }
+      ]
     }
   ]
 }

@@ -22,6 +22,17 @@
       "lifetime": 200,
       "maxSize": 15,
       "maxObjects": 1100
+    },
+    {
+      "id": "snoop",
+      "bundle": "snoop.bundle",
+      "sha256": "b89db13972c43a4b0e32efaed2c21506504f72648815656caa58bd8c368775e1",
+      "prefab": "snoop",
+      "platform": "windows",
+      "solid": false,
+      "lifetime": 200,
+      "maxSize": 10,
+      "maxObjects": 1400
     }
   ]
 }
